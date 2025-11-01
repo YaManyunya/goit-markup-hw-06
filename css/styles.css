@@ -289,6 +289,9 @@ a {
 .mob-menu-nav {
   margin-bottom: auto;
 }
+.mob_contact {
+  margin-bottom: 48px;
+}
 
 .nav-mob-list {
   font-size: 36px;
@@ -311,7 +314,6 @@ a {
 }
 .mob-list_contacts {
   font-style: normal;
-  margin-bottom: 48px;
   font-size: 20px;
   font-weight: 500;
   line-height: 1.2;
@@ -368,10 +370,19 @@ a {
       rgba(46, 47, 66, 0.7),
       rgba(46, 47, 66, 0.7)
     ),
-    url(../images/hero.jpg);
+    url(../images/main/mob_Dark-bg-min.jpg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+}
+@media (min-resolution: 192dpi) {
+  .main-hero {
+    background-image: linear-gradient(
+        rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)
+      ),
+      url(../images/main/mob_Dark-bg@2x-min.jpg);
+  }
 }
 
 .main-hero-container {
@@ -415,6 +426,20 @@ a {
     padding: 112px 0;
     max-width: 768px;
     height: 436px;
+    background-image: linear-gradient(
+        rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)
+      ),
+      url(../images/main/tab_Dark-bg-min.jpg);
+  }
+  @media (min-resolution: 192dpi) {
+    .main-hero {
+      background-image: linear-gradient(
+          rgba(46, 47, 66, 0.7),
+          rgba(46, 47, 66, 0.7)
+        ),
+        url(../images/main/tab_Dark-bg@2x-min.jpg);
+    }
   }
 
   .main-hero-title {
@@ -430,8 +455,21 @@ a {
     padding: 188px 0;
     max-width: 1440px;
     height: 600px;
+    background-image: linear-gradient(
+        rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)
+      ),
+      url(../images/main/desk_Dark-bg-min.jpg);
   }
-
+  @media (min-resolution: 192dpi) {
+    .main-hero {
+      background-image: linear-gradient(
+          rgba(46, 47, 66, 0.7),
+          rgba(46, 47, 66, 0.7)
+        ),
+        url(../images/main/desk_Dark-bg@2x-min.jpg);
+    }
+  }
   .main-hero-title {
     margin-bottom: 48px;
     width: 496px;
@@ -507,8 +545,6 @@ a {
 @media screen and (min-width: 1158px) {
   .main-First-section {
     margin: 0 auto;
-    max-width: 1440px;
-    max-height: 464px;
     padding-top: 120px;
     padding-bottom: 120px;
   }
@@ -587,6 +623,7 @@ a {
   margin-top: 0px;
   margin-bottom: 8px;
   font-size: 20px;
+  font-weight: 500;
   line-height: 1.2;
   text-align: center;
   letter-spacing: 0.02em;
@@ -596,6 +633,7 @@ a {
 .main-third-section-list-text {
   margin-top: 0px;
   margin-bottom: 8px;
+  font-weight: 400;
   line-height: 1.5;
   text-align: center;
   letter-spacing: 0.02em;
@@ -677,6 +715,7 @@ a {
 }
 
 .main-list-two-head {
+  font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: 0.02em;
@@ -740,6 +779,7 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 72px;
+  justify-content: center;
 }
 .footer-logo {
   display: block;
@@ -811,7 +851,6 @@ a {
 }
 
 .footer-subscribe {
-  width: 288px;
   margin-left: auto;
 }
 .footer-subscribe-text {
@@ -826,23 +865,34 @@ a {
   text-align: center;
 }
 .input-form {
-}
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    justify-content: center;
+  }
 
 .input-item {
-  background-color: transparent;
+ background-color: transparent;
   width: 288px;
   height: 40px;
   border: 1px solid var(--body-background-color);
   border-radius: 4px;
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
   font-size: 12px;
-  line-height: 24px;
+  font-weight: 400;
+  line-height: 2;
   letter-spacing: 0.04em;
   padding-left: 16px;
-  padding-top: 8px;
-  padding-bottom: 8px;
   color: var(--body-background-color);
-  margin-bottom: 16px;
+
+}
+.input::placeholder {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  color: var(--body-background-color);
 }
 
 .input-item:hover,
@@ -908,10 +958,6 @@ a {
     width: 264px;
   }
 
-  .input-form {
-    display: flex;
-    gap: 24px;
-  }
   .input-button {
     margin-left: 0;
   }
@@ -926,6 +972,7 @@ a {
     padding-bottom: 100px;
   }
   .footer-f {
+    gap: 0;
     align-items: baseline;
     padding: 0;
   }
@@ -937,13 +984,12 @@ a {
   .footer-logo-block {
     margin-top: 0px;
     width: 264px;
+    margin-right: 120px;
   }
   .footer-text {
     width: 264px;
   }
-  .footer-media {
-    margin-left: 120px;
-  }
+
   .footer-social-text {
     margin-top: 0px;
     margin-bottom: 16px;
@@ -952,17 +998,22 @@ a {
     line-height: 1.5;
     letter-spacing: 0.02em;
   }
+  .input-form {
+    gap: 23px;
+  }
   .footer-subscribe {
     width: 453px;
-    margin-left: auto;
+    margin-left: 0;
   }
   .footer-subscribe-text {
     width: 453px;
   }
 
-  .input-form {
-    display: flex;
-    gap: 24px;
+  .footer-media{
+  margin-right: 80px;
+}
+.input-button {
+    margin-right: 0;
   }
 }
 
